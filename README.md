@@ -1,2 +1,2 @@
 # Naby2
-[setup documentation](understand the process of documentation)
+[Detailed documentation](doc/setup.md)
