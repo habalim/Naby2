@@ -1,2 +1,2 @@
 # Naby2
-lifestyle choices
+[setup documentation](understand the process of documentation)
